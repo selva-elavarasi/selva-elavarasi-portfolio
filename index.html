@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | elavarasi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== THEME TOGGLE ========== -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+    <span class="icon-light">🌙</span>
+    <span class="icon-dark">☀️</span>
+  </button>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="logo">&lt;Dev /&gt;</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-text fade-in-up">
+        <p class="greeting">Hello, I'm</p>
+        <h1 class="hero-name">Your Name</h1>
+        <p class="hero-title">
+          <span class="typed-text"></span><span class="cursor">|</span>
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper fade-in-up delay-300">
+        <div class="hero-image-container" id="heroImage3D">
+          <div class="glow-ring"></div>
+          <img src="./flowers.avif" alt="Profile Photo" class="hero-image" />
+        </div>
+      </div> 
+    </div>
+    <a href="#about" class="scroll-indicator">
+      <span class="arrow-down">↓</span>
+      <span>Scroll</span>
+    </a>
+    <canvas id="particles" class="particles-canvas"></canvas>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title fade-in">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-image fade-in-left">
+          <div class="about-image-container">
+            <div class="image-decoration"></div>
+            <img src="./flowers.avif" alt="About Me" />
+          </div>
+        </div>
+        <div class="about-text fade-in-right">
+          <h3>Passionate Developer &amp; Creative Thinker</h3>
+          <p>
+            I'm a full-stack developer with a passion for building beautiful, functional,
+            and user-centered digital experiences. With 3+ years of experience in web development,
+            I turn ideas into reality using clean code and modern technologies.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring new technologies, contributing to
+            open-source projects, or sharing knowledge with the developer community.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="30">0</span>+
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="3">0</span>+
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="20">0</span>+
+              <span class="stat-label">Clients</span>
+            </div>
+          </div>
+          <a href="#projects" class="btn btn-primary">See My Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title fade-in">My <span>Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-card fade-in-up" data-tilt>
+          <div class="skill-icon">🌐</div>
+          <h3>HTML5</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="95"></div>
+          </div>
+          <span class="skill-percent">95%</span>
+        </div>
+
+        <div class="skill-card fade-in-up delay-100" data-tilt>
+          <div class="skill-icon">🎨</div>
+          <h3>CSS3 / SCSS</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="90"></div>
+          </div>
+          <span class="skill-percent">90%</span>
+        </div>
+
+        <div class="skill-card fade-in-up delay-200" data-tilt>
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="85"></div>
+          </div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <div class="skill-card fade-in-up delay-300" data-tilt>
+          <div class="skill-icon">⚛️</div>
+          <h3>React</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card fade-in-up delay-400" data-tilt>
+          <div class="skill-icon">🟢</div>
+          <h3>Node.js</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="75"></div>
+          </div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <div class="skill-card fade-in-up delay-500" data-tilt>
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <div class="skill-card fade-in-up delay-600" data-tilt>
+          <div class="skill-icon">🗄️</div>
+          <h3>Databases</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="78"></div>
+          </div>
+          <span class="skill-percent">78%</span>
+        </div>
+
+        <div class="skill-card fade-in-up delay-700" data-tilt>
+          <div class="skill-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <div class="skill-bar">
+            <div class="skill-progress" data-width="92"></div>
+          </div>
+          <span class="skill-percent">92%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title fade-in">My <span>Projects</span></h2>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web App</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card fade-in-up" data-category="web">
+          <div class="project-image">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View Project">🔗</a>
+              <a href="#" class="project-github" aria-label="View Code">💻</a>
+            </div>
+            <img src="https://picsum.photos/seed/project1/600/400" alt="Project 1" />
+          </div>
+          <div class="project-info">
+            <span class="project-tag">React</span>
+            <h3>E-Commerce Platform</h3>
+            <p>A full-stack e-commerce application with payment integration and admin dashboard.</p>
+          </div>
+        </div>
+
+        <div class="project-card fade-in-up delay-100" data-category="mobile">
+          <div class="project-image">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View Project">🔗</a>
+              <a href="#" class="project-github" aria-label="View Code">💻</a>
+            </div>
+            <img src="https://picsum.photos/seed/project2/600/400" alt="Project 2" />
+          </div>
+          <div class="project-info">
+            <span class="project-tag">React Native</span>
+            <h3>Fitness Tracker App</h3>
+            <p>Mobile application for tracking workouts, nutrition, and health goals.</p>
+          </div>
+        </div>
+
+        <div class="project-card fade-in-up delay-200" data-category="design">
+          <div class="project-image">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View Project">🔗</a>
+              <a href="#" class="project-github" aria-label="View Code">💻</a>
+            </div>
+            <img src="https://picsum.photos/seed/project3/600/400" alt="Project 3" />
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Figma / UI</span>
+            <h3>Brand Identity System</h3>
+            <p>Complete design system including typography, colors, and component library.</p>
+          </div>
+        </div>
+
+        <div class="project-card fade-in-up delay-300" data-category="web">
+          <div class="project-image">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View Project">🔗</a>
+              <a href="#" class="project-github" aria-label="View Code">💻</a>
+            </div>
+            <img src="https://picsum.photos/seed/project4/600/400" alt="Project 4" />
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Node.js</span>
+            <h3>Real-Time Chat App</h3>
+            <p>WebSocket-based chat application with rooms, typing indicators, and media sharing.</p>
+          </div>
+        </div>
+
+        <div class="project-card fade-in-up delay-400" data-category="web">
+          <div class="project-image">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View Project">🔗</a>
+              <a href="#" class="project-github" aria-label="View Code">💻</a>
+            </div>
+            <img src="https://picsum.photos/seed/project5/600/400" alt="Project 5" />
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Python / Flask</span>
+            <h3>AI Image Generator</h3>
+            <p>Machine learning powered image generation tool with style transfer capabilities.</p>
+          </div>
+        </div>
+
+        <div class="project-card fade-in-up delay-500" data-category="mobile">
+          <div class="project-image">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="View Project">🔗</a>
+              <a href="#" class="project-github" aria-label="View Code">💻</a>
+            </div>
+            <img src="https://picsum.photos/seed/project6/600/400" alt="Project 6" />
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Flutter</span>
+            <h3>Travel Companion</h3>
+            <p>Cross-platform travel app with itinerary planning, maps, and local recommendations.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-logo">&lt;Dev /&gt;</p>
+        <div class="social-links">
+          <a href="#" aria-label="GitHub">🐙</a>
+          <a href="#" aria-label="LinkedIn">💼</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Email">📧</a>
+        </div>
+        <p class="copyright">&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
